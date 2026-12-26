@@ -1,0 +1,16 @@
+{
+  "name": "fleetmind-platform",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FleetMind — Secure Full-Stack Decision Intelligence Platform for Commercial Fleets (EQUIP AUTO Maroc-MAT 2027)",
+  "scripts": {
+    "start": "node backend/server.mjs",
+    "test:backend": "node --test backend/tests/api.test.mjs",
+    "build:frontend": "npm.cmd --prefix frontend run build",
+    "dev:frontend": "npm.cmd --prefix frontend run dev"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
